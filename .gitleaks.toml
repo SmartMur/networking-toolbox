@@ -1,0 +1,9 @@
+[allowlist]
+description = "Ignore private key header strings generated as output templates"
+paths = [
+  '''src/lib/components/tools/DKIMKeyGenerator.svelte''',
+]
+regexes = [
+  '''-----BEGIN PRIVATE KEY-----''',
+  '''-----END PRIVATE KEY-----''',
+]
